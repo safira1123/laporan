@@ -1,0 +1,25 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "title": "Aplikasi Tiket Bioskop",
+      "category": "Web App",
+      "desc": "Sistem pemesanan tiket menggunakan PHP dan MySQL.",
+      "image": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?q=80&w=500&auto=format"
+    },
+    {
+      "id": 2,
+      "title": "Dessert Catalog",
+      "category": "Front-end",
+      "desc": "Katalog menu makanan manis dengan desain aesthetic.",
+      "image": "https://images.unsplash.com/photo-1551024601-bec78aea704b?q=80&w=500&auto=format"
+    },
+    {
+      "id": 3,
+      "title": "Portfolio Personal",
+      "category": "UI/UX",
+      "desc": "Desain web portfolio menggunakan HTML, CSS, dan JS.",
+      "image": "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?q=80&w=500&auto=format"
+    }
+  ]
+}
